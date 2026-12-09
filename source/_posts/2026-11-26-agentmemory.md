@@ -1,11 +1,14 @@
 ---
 title: 🧠 agentmemory：讓 AI Coding Agent 接著上次的工作記憶
 date: 2026-11-26 00:00:00
+categories:
+  - AI 工具試用
 tags:
   - AI
   - Agent
   - Memory
   - MCP
+  - AgentMemory
 ---
 
 ## 🧠 agentmemory：讓 AI Coding Agent 接著上次的工作記憶

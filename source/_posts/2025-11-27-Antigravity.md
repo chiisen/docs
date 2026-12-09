@@ -1,7 +1,11 @@
 ---
 title: 🔗 使用 Google Antigravity 配合 Comet 瀏覽器分析需求，來模仿某知名遊戲平台。
 date: 2025-11-27 00:00:00
+categories:
+  - AI 工具試用
 tags:
+  - Antigravity
+  - Comet
 ---
 
 ## Antigravity

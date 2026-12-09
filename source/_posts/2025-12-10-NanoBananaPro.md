@@ -1,7 +1,10 @@
 ---
 title: 🔗 Nano Banana Pro 提示詞工程神器。專為高品質影像生成設計。
 date: 2025-12-10 00:00:00
+categories:
+  - AI 工具試用
 tags:
+  - Nano Banana Pro
 ---
 
 ## NanoBananaPro

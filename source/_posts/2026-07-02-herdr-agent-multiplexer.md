@@ -1,11 +1,14 @@
 ---
 title: 🐑 herdr：住在終端裡的「Agent 復用器」，把多個 AI Agent 收進一個視窗
 date: 2026-07-02 00:00:00
+categories:
+  - AI 工具試用
 tags:
   - AI
   - Agent
   - Rust
   - Terminal
+  - herdr
 ---
 
 ## 🐑 herdr：住在終端裡的「Agent 復用器」，把多個 AI Agent 收進一個視窗

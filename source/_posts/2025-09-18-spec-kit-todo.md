@@ -1,7 +1,10 @@
 ---
 title: 🔗 Github 推出的Spec-Driven Development (SDD) 工具包spec-kit。
 date: 2025-09-18 00:00:00
+categories:
+  - AI 工具試用
 tags:
+  - spec-kit
 ---
 
 ## spec-kit

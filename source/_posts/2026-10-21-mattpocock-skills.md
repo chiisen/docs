@@ -1,11 +1,16 @@
 ---
 title: 🛠️ mattpocock/skills：小塊、可改、給真的在寫程式的人
 date: 2026-10-21 00:00:00
+categories:
+  - AI 工具試用
 tags:
   - AI
   - Agent
   - Claude
   - Tool
+  - mattpocock-skills
+  - Claude Code
+  - Codex
 ---
 
 ## 🛠️ mattpocock/skills：小塊、可改、給真的在寫程式的人

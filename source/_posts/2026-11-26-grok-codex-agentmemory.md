@@ -1,12 +1,15 @@
 ---
 title: 🧠 Grok 與 Codex 接遠端 AgentMemory：MCP、Skills 和驗證邊界
 date: 2026-11-26 00:00:00
+categories:
+  - AI 工具試用
 tags:
   - AI
   - Agent
   - MCP
   - Grok
   - Codex
+  - AgentMemory
 ---
 
 ## 🧠 Grok 與 Codex 接遠端 AgentMemory：MCP、Skills 和驗證邊界

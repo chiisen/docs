@@ -6,6 +6,7 @@ tags:
   - JSON
   - Tool
   - CLI
+  - fixJson.js
 ---
 
 ## 🛠️ fixJson.js

@@ -6,6 +6,7 @@ tags:
   - Terminal
   - TUI
   - Bubble Tea
+  - gofm
 ---
 
 ## Terminal File Manager (gofm) 📂

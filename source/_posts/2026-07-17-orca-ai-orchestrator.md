@@ -1,11 +1,14 @@
 ---
 title: 🐳 Orca：把一整隊 AI Agent 排進同一張工作台的開源編排器
 date: 2026-07-17 00:00:00
+categories:
+  - AI 工具試用
 tags:
   - AI
   - Agent
   - Tool
   - Opensource
+  - Orca
 ---
 
 ## 🐳 Orca：把一整隊 AI Agent 排進同一張工作台的開源編排器

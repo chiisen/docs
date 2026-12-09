@@ -1,12 +1,15 @@
 ---
 title: 🔄 Claude Code 官方拆解「迴圈」設計：讓 AI Agent 自動化搞定複雜任務的四種模式
 date: 2026-07-16 00:00:00
+categories:
+  - 開發流程
 tags:
   - AI
   - Agent
   - LLM
   - Terminal
   - Claude
+  - Claude Code
 ---
 
 ## 🔄 Claude Code 官方拆解「迴圈」設計

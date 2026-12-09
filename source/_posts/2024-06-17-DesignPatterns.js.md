@@ -1,6 +1,8 @@
 ---
 title: 🔗 DesignPatterns.js
 date: 2024-06-17 00:00:00
+categories:
+  - 設計模式
 tags:
 ---
 

@@ -1,11 +1,14 @@
 ---
 title: 🦸 superpowers-zh：中文增強的 skill 框架，也是觀摩 prompt 設計的好教材
 date: 2026-05-13 00:00:00
+categories:
+  - AI 工具試用
 tags:
   - AI
   - Agent
   - Claude
   - Tool
+  - superpowers
 ---
 
 ## 🦸 superpowers-zh：中文增強的 skill 框架，也是觀摩 prompt 設計的好教材

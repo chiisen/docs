@@ -1,7 +1,10 @@
 ---
 title: 🔗 CLine (.clinerules 自定義指令)  
 date: 2025-04-25 00:00:00
+categories:
+  - AI 工具試用
 tags:
+  - Cline
 ---
 
 # CLine (.clinerules)

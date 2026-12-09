@@ -1,11 +1,14 @@
 ---
 title: 🔍 REA：用一個 MCP 服務，讓 AI Agent 逆向分析你手上的程式
 date: 2026-10-20 00:00:00
+categories:
+  - AI 工具試用
 tags:
   - AI
   - Agent
   - MCP
   - Reverse Engineering
+  - REA
 ---
 
 ## 🔍 REA：用一個 MCP 服務，讓 AI Agent 逆向分析你手上的程式

@@ -1,7 +1,10 @@
 ---
 title: 🔗 教會你用 Google AI Studio 提早結束工作回家
 date: 2025-04-18 00:00:00
+categories:
+  - AI 工具試用
 tags:
+  - Google AI Studio
 ---
 
 ## Google AI Studio

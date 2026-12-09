@@ -1,6 +1,8 @@
 ---
 title: 🔗 Functional Design Pattern
 date: 2024-08-14 00:00:00
+categories:
+  - 設計模式
 tags:
 ---
 
